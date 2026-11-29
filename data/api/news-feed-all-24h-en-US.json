@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1795943917938,
-  "crawlUpdatedAt": 1795943917938,
-  "crawlCount": 20,
+  "updatedAt": 1795975776341,
+  "crawlUpdatedAt": 1795975776341,
+  "crawlCount": 19,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -13,74 +13,238 @@
   ],
   "items": [
     {
-      "id": "CNBC Markets-Vm90aW5nIGJlZ2lucyBp",
-      "title": "Voting begins in Spain’s election that could pull Madrid closer to Trump’s Washington",
+      "id": "Investing.com News-Si5KaWxsIENGTyBNYXJr",
+      "title": "J.Jill CFO Mark W. Webb sells $297,298 in company stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/jjill-cfo-mark-w-webb-sells-297298-in-company-stock-93CH-5054602",
+      "source": "Investing.com News",
+      "publishedAt": 1795975270000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-SeKAmW0gYSBwc3ljaG9s",
+      "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
+      "summary": "",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1795974897000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U3BhY2VYIHNheXMgV2Fz",
+      "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is ’patently false’",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+      "source": "Investing.com News",
+      "publishedAt": 1795974857000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RHN0IEdsb2JhbCBlbnRp",
+      "title": "Dst Global entities sell $2.09 million of Chime Financial stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/dst-global-entities-sell-209-million-of-chime-financial-stock-93CH-5054598",
+      "source": "Investing.com News",
+      "publishedAt": 1795974370000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RFNUIEdsb2JhbCBlbnRp",
+      "title": "DST Global entities sell $2.1 million in Chime Financial stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/dst-global-entities-sell-21-million-in-chime-financial-stock-93CH-5054589",
+      "source": "Investing.com News",
+      "publishedAt": 1795973474000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-QW1hbGdhbWF0ZWQgRmlu",
+      "title": "Amalgamated Financial 10% owner group sells $3.8M in stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/amalgamated-financial-10-owner-group-sells-38m-in-stock-93CH-5054588",
+      "source": "Investing.com News",
+      "publishedAt": 1795973463000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-T1BFQysgZGVsYXlzIDIw",
+      "title": "OPEC+ delays 2027 output and capacity decisions until mid-year amid Iran war",
+      "summary": "",
+      "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+      "source": "Investing.com News",
+      "publishedAt": 1795972861000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-V29ya2VycyBVbml0ZWQg",
+      "title": "Workers United group sells $3.8M in Amalgamated Financial stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/workers-united-group-sells-38m-in-amalgamated-financial-stock-93CH-5054582",
+      "source": "Investing.com News",
+      "publishedAt": 1795972571000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-QmFuYyBvZiBDYWxpZm9y",
+      "title": "Banc of California general counsel sells $192,847 in stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/banc-of-california-general-counsel-sells-192847-in-stock-93CH-5054581",
+      "source": "Investing.com News",
+      "publishedAt": 1795972564000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VS5TLiB0byB0aWdodGVu",
+      "title": "U.S. to tighten chip export controls if China diversion confirmed, Trump aide says",
+      "summary": "",
+      "url": "https://www.investing.com/news/company-news/us-to-tighten-chip-export-controls-if-china-diversion-confirmed-trump-aide-says-5054566",
+      "source": "Investing.com News",
+      "publishedAt": 1795970881000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RW50ZXJneSBvZmZpY2Vy",
+      "title": "Entergy officer sells $594,720 in common stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/entergy-officer-sells-594720-in-common-stock-93CH-5054565",
+      "source": "Investing.com News",
+      "publishedAt": 1795970767000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-NCBiaWcgdGhpbmdzIHdl",
+      "title": "4 big things we&apos;re watching in the stock market in the week ahead",
+      "summary": "",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1795967359000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-U2F1ZGktbGVkIGNvYWxp",
+      "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1795962525000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-TmV0ZmxpeCZhcG9zO3Mg",
+      "title": "Netflix&apos;s gaming strategy is maturing. Will it pay off?",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1795957201000,
+      "lang": "en-US",
+      "topics": [
+        "rates",
+        "crypto"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-SG93IHRvIGxpbWl0IGtp",
+      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "summary": "",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1795957201000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-Vm90aW5nIHVuZGVyd2F5",
+      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
       "summary": "",
       "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
       "source": "CNBC Markets",
-      "publishedAt": 1795941489000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-V2hhdOKAmXMgdGhlIEdE",
-      "title": "What’s the GDP impact of the UK-EU reset deal?",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
-      "source": "Investing.com News",
-      "publishedAt": 1795941009000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-U291dGggS29yZWEgbWF5",
-      "title": "South Korea may double stock rescue fund to $15 billion amid market rout",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
-      "source": "Investing.com News",
-      "publishedAt": 1795937496000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-Qml0Y29pbiBwcmljZSBo",
-      "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-      "summary": "",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-      "source": "Investing.com News",
-      "publishedAt": 1795932929000,
-      "lang": "en-US",
-      "topics": [
-        "crypto"
-      ],
-      "symbols": [
-        "BTC"
-      ],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-U3dpc3Mgdm90ZSBvbiBl",
-      "title": "Swiss vote on easing weapons exports in test of neutrality",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality-5054490",
-      "source": "Investing.com News",
-      "publishedAt": 1795932380000,
+      "publishedAt": 1795945793000,
       "lang": "en-US",
       "topics": [
         "macro"
@@ -120,96 +284,6 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-VS5TLiBCbGFjayBGcmlk",
-      "title": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
-      "source": "Investing.com News",
-      "publishedAt": 1795931696000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-QmluYW5jZSBhZGRzIEhv",
-      "title": "Binance adds Hong Kong stock trading in push beyond cryptocurrencies",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/binance-adds-hong-kong-stock-trading-in-push-beyond-cryptocurrencies-5054487",
-      "source": "Investing.com News",
-      "publishedAt": 1795928529000,
-      "lang": "en-US",
-      "topics": [
-        "crypto"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VEhFIENMT0NLIElTIFRJ",
-      "title": "THE CLOCK IS TICKING: Cyber Monday is your LAST chance to get 60% off InvestingPro",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/the-clock-is-ticking-cyber-monday-is-your-last-chance-to-get-60-off-investingpro-5054315",
-      "source": "Investing.com News",
-      "publishedAt": 1795928170000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-TEFTVCBDSEFOQ0U6IFVu",
-      "title": "LAST CHANCE: Unlock InvestingPro’s lowest price of 2026 BEFORE CYBER MONDAY ENDS",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/only-until-tomorrow-unlock-wall-streets-best-tech-bargains-under-750-a-month-5053875",
-      "source": "Investing.com News",
-      "publishedAt": 1795928057000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-U2Ftc3VuZyBFbGVjdHJv",
-      "title": "Samsung Electronics plans to unveil first humanoid robot in January - Reuters",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
-      "source": "Investing.com News",
-      "publishedAt": 1795925942000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-U291dGggS29yZWFuIHN0",
-      "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/south-korean-stocks-face-uncertain-2027-as-aidriven-rally-unravels-5054483",
-      "source": "Investing.com News",
-      "publishedAt": 1795924101000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-VHJ1bXAtYmFja2VkIFdv",
       "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
       "summary": "",
@@ -222,96 +296,6 @@
       ],
       "symbols": [],
       "sentimentHint": "negative",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SGUgZm91Z2h0IHRoZSBF",
-      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1795876497000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VGhlIElyYW4gd2FyIGNv",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1795876491000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VS5TLiBkZW5pZXMgSXJh",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1795874803000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QUkgZGF0YSBjZW50ZXIg",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1795874401000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QmlsbGlvbnMgb24gdGhl",
-      "title": "Billions on the line for Berkshire utility as Oregon&apos;s high court reviews wildfire claims",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1795873606000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VGhlIGRvY3RvciwgdGhl",
-      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "summary": "",
-      "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1795870802000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     }
   ]
