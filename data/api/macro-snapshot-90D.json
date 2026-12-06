@@ -373,7 +373,7 @@
         },
         {
           "ts": 1796515200000,
-          "value": 46884.30859375
+          "value": 46228.87109375
         }
       ]
     },
@@ -945,7 +945,7 @@
         },
         {
           "ts": 1796533200000,
-          "value": 0
+          "value": 104.96299743652344
         }
       ]
     },
@@ -1470,17 +1470,21 @@
         {
           "ts": 1796360400000,
           "value": 3783.300048828125
+        },
+        {
+          "ts": 1796598053000,
+          "value": 3783.300048828125
         }
       ]
     }
   ],
   "factors": {
-    "totalMarketCapUsd": 1717730515917.6782,
-    "totalVolumeUsd": 114224008344.23868,
-    "marketCapChange24h": 4.202419316105476,
-    "btcDominance": 54.67075465793286
+    "totalMarketCapUsd": 1741293662299.2974,
+    "totalVolumeUsd": 98165113467.54935,
+    "marketCapChange24h": 2.9957793719280192,
+    "btcDominance": 53.69541890392278
   },
-  "updatedAt": 1796574722937,
+  "updatedAt": 1796598656348,
   "quality": "fresh",
   "sources": [
     "Yahoo Finance",
