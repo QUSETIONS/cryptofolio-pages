@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "updatedAt": 1797605747682,
-  "crawlUpdatedAt": 1797605747682,
+  "updatedAt": 1797622718935,
+  "crawlUpdatedAt": 1797622718935,
   "crawlCount": 40,
   "lastErrorCode": "",
   "quality": "fresh",
@@ -13,12 +13,346 @@
   ],
   "items": [
     {
+      "id": "CNBC Markets-QW5vdGhlciBob3QgSVBP",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "summary": "",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797622291000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [
+        "NDX"
+      ],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-UmV0cmFjdGFibGUgVGVj",
+      "title": "Retractable Technologies CEO buys $10.9K in stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-109k-in-stock-93CH-5095509",
+      "source": "Investing.com News",
+      "publishedAt": 1797622262000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RnJhbmtsaW4gRmluYW5j",
+      "title": "Franklin Financial director buys $12,816 in stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/franklin-financial-director-buys-12816-in-stock-93CH-5095508",
+      "source": "Investing.com News",
+      "publishedAt": 1797622248000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-V2FsbCBTdCByaXNlcyBh",
+      "title": "Wall St rises as megacaps, financials offset Micron warning impact",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715",
+      "source": "Investing.com News",
+      "publishedAt": 1797622221000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-QW1hem9uIHNpZ25zIGRl",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797621948000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-THVpZ2kgTWFuZ2lvbmXi",
+      "title": "Luigi Mangione’s lawyer urges judge to spare him life sentence for insurance CEO killing",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+      "source": "Investing.com News",
+      "publishedAt": 1797621877000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-R29vZ2xlIGxhdW5jaGVz",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797621657000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-UHJvRmVlWCBBbmFseXNp",
+      "title": "ProFeeX Analysis Shows TRON Energy Rentals Could Account for Nearly 80% of Projected TRX Staking Income",
+      "summary": "",
+      "url": "https://www.investing.com/news/press-releases/profeex-analysis-shows-tron-energy-rentals-could-account-for-nearly-80-of-projected-trx-staking-income-5095497",
+      "source": "Investing.com News",
+      "publishedAt": 1797621556000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U1BZIGFuZCB0cmlwbGUg",
+      "title": "SPY and triple witching: how to navigate the final hour of expiry",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/spy-and-triple-witching-how-to-navigate-the-final-hour-of-expiry-93CH-5095493",
+      "source": "Investing.com News",
+      "publishedAt": 1797621162000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-TG9zIEFuZ2VsZXMgY29u",
+      "title": "Los Angeles container port set to break volume record after US-China trade truce",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/los-angeles-container-port-set-to-break-volume-record-after-uschina-trade-truce-5095492",
+      "source": "Investing.com News",
+      "publishedAt": 1797621139000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Q2F0ZXJwaWxsYXIgRmlu",
+      "title": "Caterpillar Financial Services launches new medium-term notes program",
+      "summary": "",
+      "url": "https://www.investing.com/news/sec-filings/caterpillar-financial-services-launches-new-mediumterm-notes-program-93CH-5095491",
+      "source": "Investing.com News",
+      "publishedAt": 1797621088000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Um95YWwgQ2FyaWJiZWFu",
+      "title": "Royal Caribbean vs Carnival: cruise stock earnings outlook compared",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/royal-caribbean-vs-carnival-cruise-stock-earnings-outlook-compared-93CH-5095490",
+      "source": "Investing.com News",
+      "publishedAt": 1797620851000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U291dGhlcm4gTWlzc291",
+      "title": "Southern Missouri Bancorp adopts new incentive and deferred compensation plans",
+      "summary": "",
+      "url": "https://www.investing.com/news/sec-filings/southern-missouri-bancorp-adopts-new-incentive-and-deferred-compensation-plans-93CH-5095489",
+      "source": "Investing.com News",
+      "publishedAt": 1797620815000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-TGF3c3VpdCBzZWVrcyB0",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to &apos;Lake America&apos;",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797620505000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-Q29tbWVyY2UgYmxhY2ts",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797619112000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-Q2hvY29sYXRlLCBiZWVy",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797618300000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-QmFuayBzdG9ja3MgYXBw",
+      "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797617723000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-Q3JpdGljcyBwYW5uZWQg",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797616223000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-VGhlIEZlZCBpcyByZXRo",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797613862000,
+      "lang": "zh-CN",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [
+        "FED"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-TWljcm9uIG9mZmVycyB5",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797613365000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-V2UmYXBvcztyZSBidXlp",
+      "title": "We&apos;re buying again in a market still oversold even after Thursday&apos;s incredible rally",
+      "summary": "",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797613155000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-QnJlbnQgb2lsIGhvbGRz",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797613066000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
       "id": "CNBC Markets-RGFyZGVuIFJlc3RhdXJh",
       "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
       "source": "CNBC Markets",
-      "publishedAt": 1797605676000,
+      "publishedAt": 1797609464000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -28,57 +362,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-RG9uZWdhbCBHcm91cCBi",
-      "title": "Donegal Group board approves new annual executive incentive plan",
+      "id": "CNBC Markets-RmFtaWx5IG9mZmljZXMg",
+      "title": "Family offices butt heads as they try to boost headcount",
       "summary": "",
-      "url": "https://www.investing.com/news/sec-filings/donegal-group-board-approves-new-annual-executive-incentive-plan-93CH-5095248",
-      "source": "Investing.com News",
-      "publishedAt": 1797605568000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-V2h5IGlzIFRlc2xhIHN0",
-      "title": "Why is Tesla stock rallying today?",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5095247",
-      "source": "Investing.com News",
-      "publishedAt": 1797605475000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-Q2FuYWRpYW4gc3RvY2tz",
-      "title": "Canadian stocks open higher amid hopes for year-end rally",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/canadian-stocks-extend-gains-amid-hopes-for-yearend-rally-5094907",
-      "source": "Investing.com News",
-      "publishedAt": 1797605409000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-V2h5IGlzIFBhbG8gQWx0",
-      "title": "Why is Palo Alto Networks stock surging today?",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5095244",
-      "source": "Investing.com News",
-      "publishedAt": 1797605340000,
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797609268000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -88,12 +377,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-T25kYXMgSG9sZGluZ3Mg",
-      "title": "Ondas Holdings stock price target cut to $14 by Lake Street on multiple compression",
+      "id": "CNBC Markets-SW5zaWRlIHRoZSBpbnRl",
+      "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
       "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/ondas-holdings-stock-price-target-cut-to-14-by-lake-street-on-multiple-compression-93CH-5095245",
-      "source": "Investing.com News",
-      "publishedAt": 1797605340000,
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797608479000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -103,12 +392,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-SW5jb21pbmcgU2VuYXRl",
-      "title": "Incoming Senate majority leader warns StubHub over consumer arbitration practices",
+      "id": "CNBC Markets-QWlybGluZXMgYmV0IG9u",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/incoming-senate-majority-leader-warns-stubhub-over-consumer-arbitration-practices-5095242",
-      "source": "Investing.com News",
-      "publishedAt": 1797605334000,
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797607281000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -118,47 +407,49 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-SW9uaWMgRGlnaXRhbCBz",
-      "title": "Ionic Digital stock rating reiterated by Texas Capital on ERCOT pathway",
+      "id": "CNBC Markets-QW4gZWVyaWUgc2ltaWxh",
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
       "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/ionic-digital-stock-rating-reiterated-by-texas-capital-on-ercot-pathway-93CH-5095241",
-      "source": "Investing.com News",
-      "publishedAt": 1797605332000,
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797606923000,
       "lang": "zh-CN",
       "topics": [
-        "rates"
+        "macro"
       ],
       "symbols": [],
       "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-Q2FuYWRpYW4gcmV0YWls",
-      "title": "Canadian retail sales fall by less than expected in October",
+      "id": "CNBC Markets-Q29uZ3Jlc3MgcGFzc2Vz",
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here&apos;s what to know",
       "summary": "",
-      "url": "https://www.investing.com/news/economic-indicators/canadian-retail-sales-fall-by-less-than-expected-in-october-5095222",
-      "source": "Investing.com News",
-      "publishedAt": 1797605319000,
+      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797606534000,
       "lang": "zh-CN",
       "topics": [
         "macro"
       ],
       "symbols": [],
-      "sentimentHint": "negative",
+      "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-TWljcm9uIHNsaWRlcyBh",
-      "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+      "id": "CNBC Markets-QW50aHJvcGljIGlzIHNl",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
-      "source": "Investing.com News",
-      "publishedAt": 1797605302000,
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797606053000,
       "lang": "zh-CN",
       "topics": [
         "macro"
       ],
-      "symbols": [],
+      "symbols": [
+        "NDX"
+      ],
       "sentimentHint": "neutral",
       "quality": "fresh"
     },
@@ -180,51 +471,6 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-QmxhY2tCZXJyeSBzdG9j",
-      "title": "BlackBerry stock hits 52-week high at 13.61 USD",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/blackberry-stock-hits-52week-high-at-1361-usd-93CH-5095240",
-      "source": "Investing.com News",
-      "publishedAt": 1797605251000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-TWljcm9uIG9mZmVycyB5",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797604980000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Q05CQyBTcG9ydDogSW5z",
-      "title": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797604726000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-Q29wcGVyIHByaWNlIGZv",
       "title": "Copper price forecast for 2027: Can the metals market&apos;s fading AI trade rally?",
       "summary": "",
@@ -240,64 +486,17 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-SW5zaWRlIFdlYWx0aDog",
-      "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "id": "CNBC Markets-TnZpZGlhIGlzIG1ha2lu",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
       "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
       "source": "CNBC Markets",
-      "publishedAt": 1797603668000,
+      "publishedAt": 1797601753000,
       "lang": "zh-CN",
       "topics": [
         "macro"
       ],
       "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QnJlbnQgb2lsIGhvbGRz",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797602745000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-T3VyIHRvcCAxMCB0aGlu",
-      "title": "Our top 10 things to watch in the stock market Friday",
-      "summary": "",
-      "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797602538000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QW50aHJvcGljIGlzIHNl",
-      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797601163000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [
-        "NDX"
-      ],
       "sentimentHint": "neutral",
       "quality": "fresh"
     },
@@ -323,36 +522,6 @@
       "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
       "source": "CNBC Markets",
       "publishedAt": 1797599702000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SG93IG1hbmFnZXJzIGNh",
-      "title": "How managers can coach their teams as AI changes the job",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797597419000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QWlybGluZXMgYmV0IG9u",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797595201000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -392,36 +561,6 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-V2h5IFNvdXRoIEtvcmVh",
-      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797574768000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SmFwYW4gcmFpc2VzIHJh",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797566283000,
-      "lang": "zh-CN",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-RWxvbiBNdXNrLCBTcGFj",
       "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
       "summary": "",
@@ -434,36 +573,6 @@
       ],
       "symbols": [],
       "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-RkRBIGFwcHJvdmVzIE5v",
-      "title": "FDA approves Novo&apos;s next-generation obesity injection, Glemway",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797549312000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-RklGQSBjb25maXJtcyAy",
-      "title": "FIFA confirms 2030 and 2034 men&apos;s World Cups will air on Netflix in the U.S.",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797548107000,
-      "lang": "zh-CN",
-      "topics": [
-        "crypto"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
       "quality": "fresh"
     },
     {
@@ -503,111 +612,6 @@
       "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
       "source": "CNBC Markets",
       "publishedAt": 1797543201000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-JmFwb3M7VGhhdCZhcG9z",
-      "title": "&apos;That&apos;s not nice&apos;: Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797542130000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QW50aHJvcGljJmFwb3M7",
-      "title": "Anthropic&apos;s Daniela Amodei becomes the richest self-made woman in America",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797540982000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Q29uZ3Jlc3MgcGFzc2Vz",
-      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here&apos;s what to know",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797540859000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Q29uZ3Jlc3MgcGFzc2Vz",
-      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797537498000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Q29uZ3Jlc3Mgb3ZlcnJp",
-      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797534904000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Vm9sa3N3YWdlbiB0byBi",
-      "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors&apos; U.S. plant",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797531000000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QW50aHJvcGljIGFubm91",
-      "title": "Anthropic announces new voice features, days after OpenAI&apos;s buzzy Skydive launch",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797530512000,
       "lang": "zh-CN",
       "topics": [
         "macro"
