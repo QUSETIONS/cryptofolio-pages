@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1797839401063,
-  "crawlUpdatedAt": 1797839401063,
-  "crawlCount": 32,
+  "updatedAt": 1797875255353,
+  "crawlUpdatedAt": 1797875255353,
+  "crawlCount": 28,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -13,12 +13,29 @@
   ],
   "items": [
     {
-      "id": "Investing.com News-QWx0cmlhLCBKYXBhbiBU",
-      "title": "Altria, Japan Tobacco raise Imperial Brands bid for fourth time to £29.87 billion",
+      "id": "Investing.com News-Q3VyaXMgc3RvY2sgcmF0",
+      "title": "Curis stock rating cut to Neutral by H.C. Wainwright on Nasdaq delisting, strategic review",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-raise-imperial-brands-bid-for-fourth-time-to-2987-billion-5097588",
+      "url": "https://www.investing.com/news/analyst-ratings/curis-stock-rating-cut-to-neutral-by-hc-wainwright-on-nasdaq-delisting-strategic-review-93CH-5098690",
       "source": "Investing.com News",
-      "publishedAt": 1797838930000,
+      "publishedAt": 1797873896000,
+      "lang": "zh-CN",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [
+        "NDX"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-QW5nbG8gQW1lcmljYW4g",
+      "title": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
+      "source": "Investing.com News",
+      "publishedAt": 1797873883000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -28,12 +45,149 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-VHJlYXN1cnkgeWllbGRz",
-      "title": "Treasury yields hold steady as holiday-shortened week begins",
+      "id": "Investing.com News-QU5JIFBoYXJtYWNldXRp",
+      "title": "ANI Pharmaceuticals closes Egetis tender offer at 92% acceptance",
+      "summary": "",
+      "url": "https://www.investing.com/news/company-news/ani-pharmaceuticals-closes-egetis-tender-offer-at-92-acceptance-93CH-5098688",
+      "source": "Investing.com News",
+      "publishedAt": 1797873875000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VVMgSG91c2UgdG8gdm90",
+      "title": "US House to vote on sweeping chips export-control legislation",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+      "source": "Investing.com News",
+      "publishedAt": 1797873524000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-V2FsbCBTdHJlZXQgcGFy",
+      "title": "Wall Street pares gains, Nasdaq flat as Anthropic drags down AI stocks",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
+      "source": "Investing.com News",
+      "publishedAt": 1797873250000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [
+        "NDX"
+      ],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VVMgc2hhbGUgZGVhbHMg",
+      "title": "US shale deals to top $100 billion in 12-18 months as AI and LNG spur bets",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/us-shale-deals-to-top-100-billion-in-1218-months-as-ai-and-lng-spur-bets-5098681",
+      "source": "Investing.com News",
+      "publishedAt": 1797873175000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-U3BhY2VYIHNoYXJlcyBo",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797872986000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RXVyb3BlYW4gc3RvY2tz",
+      "title": "European stocks climb amid strength in tech, defense shares",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/european-stocks-edge-higher-amid-strength-in-tech-defense-shares-5097687",
+      "source": "Investing.com News",
+      "publishedAt": 1797872985000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VS5LLiBzdG9ja3MgaGln",
+      "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.67%",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-067-5098679",
+      "source": "Investing.com News",
+      "publishedAt": 1797872955000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U3BhaW4gc3RvY2tzIGhp",
+      "title": "Spain stocks higher at close of trade; IBEX 35 up 0.71%",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-071-5098678",
+      "source": "Investing.com News",
+      "publishedAt": 1797872928000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-UG9ydHVnYWwgc3RvY2tz",
+      "title": "Portugal stocks higher at close of trade; PSI up 0.69%",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-069-5098677",
+      "source": "Investing.com News",
+      "publishedAt": 1797872903000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-MTAteWVhciBUcmVhc3Vy",
+      "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
       "source": "CNBC Markets",
-      "publishedAt": 1797838859000,
+      "publishedAt": 1797872701000,
       "lang": "zh-CN",
       "topics": [
         "rates"
@@ -45,12 +199,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-UnVzc2lh4oCZcyBMTkcg",
-      "title": "Russia’s LNG output set to hold steady in 2026",
+      "id": "CNBC Markets-Q2FwaXRhbCBPbmUgdG8g",
+      "title": "Capital One to buy Cars.com for about $993 million",
       "summary": "",
-      "url": "https://www.investing.com/news/commodities-news/russias-lng-output-set-to-hold-steady-in-2026-93CH-5097584",
-      "source": "Investing.com News",
-      "publishedAt": 1797838367000,
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797870963000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -60,12 +214,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-RGFrdHJvbmljcyBDRU8g",
-      "title": "Daktronics CEO purchases $51,200 in company stock",
+      "id": "CNBC Markets-V2UmYXBvcztyZSBidXlp",
+      "title": "We&apos;re buying more shares of our other 2 financial stocks",
       "summary": "",
-      "url": "https://www.investing.com/news/insider-trading-news/daktronics-ceo-purchases-51200-in-company-stock-93CH-5097582",
-      "source": "Investing.com News",
-      "publishedAt": 1797838278000,
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797869714000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -75,12 +229,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-RGFrdHJvbmljcyBDRk8g",
-      "title": "Daktronics CFO buys $20,370 in company stock",
+      "id": "CNBC Markets-SG93IHdlYWx0aHkgaW52",
+      "title": "How wealthy investors use stock-market volatility to save on taxes",
       "summary": "",
-      "url": "https://www.investing.com/news/insider-trading-news/daktronics-cfo-buys-20370-in-company-stock-93CH-5097577",
-      "source": "Investing.com News",
-      "publishedAt": 1797838257000,
+      "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797869152000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -90,12 +244,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-QWx0cmlhLCBKYXBhbiBU",
-      "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands",
+      "id": "CNBC Markets-UnViaW8gY29uZmlybXMg",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
-      "source": "Investing.com News",
-      "publishedAt": 1797838256000,
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797868958000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -105,12 +259,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-V2luY2hlc3RlciBCYW5j",
-      "title": "Winchester Bancorp director buys $26,705 in stock",
+      "id": "CNBC Markets-QW1hem9uIHN0cmlrZXMg",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "summary": "",
-      "url": "https://www.investing.com/news/insider-trading-news/winchester-bancorp-director-buys-26705-in-stock-93CH-5097576",
-      "source": "Investing.com News",
-      "publishedAt": 1797838254000,
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797868428000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -120,12 +274,29 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-WW91bmcgcGVvcGxlIGZl",
-      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
+      "id": "CNBC Markets-VHJhZGVyIHdobyBtYWRl",
+      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
       "summary": "",
-      "url": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5097575",
-      "source": "Investing.com News",
-      "publishedAt": 1797838228000,
+      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797865740000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [
+        "SPX"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-T3BlbkFJIGxhdW5jaGVz",
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797863869000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -135,12 +306,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-U2FpbnQtR29iYWluIHNl",
-      "title": "Saint-Gobain sells Dahl Finland and Baltics unit to Sonepar",
+      "id": "CNBC Markets-Sm9iIHNlZWtlcnMgYXJl",
+      "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/saintgobain-sells-dahl-finland-and-baltics-unit-to-sonepar-5097572",
-      "source": "Investing.com News",
-      "publishedAt": 1797837917000,
+      "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797862501000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -150,12 +321,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-Qm9keWd1YXJkcyBhbmQg",
-      "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
+      "id": "CNBC Markets-RHVrZSBzaWducyBqZXJz",
+      "title": "Duke signs jersey patch deal with AI startup Serval",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/bodyguards-and-burner-phones-european-defense-firms-step-up-security-over-russia-threat-5097562",
-      "source": "Investing.com News",
-      "publishedAt": 1797837876000,
+      "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797861602000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -165,18 +336,33 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-SmVmZmVyaWVzIHJlc3Vt",
-      "title": "Jefferies resumes Sysco stock coverage with Buy on Restaurant Depot deal close",
+      "id": "CNBC Markets-T3BlbkFJIHNodXRzIGRv",
+      "title": "OpenAI shuts down experimental model after agents create an AI &apos;daughter,&apos; organize a wedding",
       "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/jefferies-resumes-sysco-stock-coverage-with-buy-on-restaurant-depot-deal-close-93CH-5097571",
-      "source": "Investing.com News",
-      "publishedAt": 1797837777000,
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797855984000,
       "lang": "zh-CN",
       "topics": [
         "macro"
       ],
       "symbols": [],
-      "sentimentHint": "neutral",
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-SGlnaGVyIHlpZWxkcyBh",
+      "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797848981000,
+      "lang": "zh-CN",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
       "quality": "fresh"
     },
     {
@@ -195,72 +381,12 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-SW52ZXN0b3JzIGFyZSBi",
-      "title": "Investors are betting on a bond bounce in 2027. Here&apos;s why",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797832801000,
-      "lang": "zh-CN",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-UnViaW8gY29uZmlybXMg",
-      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797829444000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-TnZpZGlhIGN1c3RvbWVy",
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
       "source": "CNBC Markets",
       "publishedAt": 1797824281000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-T3BlbkFJIHNodXRzIGRv",
-      "title": "OpenAI shuts down experimental model after agents create an AI &apos;daughter,&apos; organize a wedding",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797816958000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "negative",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SWdub3JlIGRlYXRoIGNy",
-      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-      "summary": "",
-      "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797810353000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -300,51 +426,6 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-U2VuYXRlIGFwcHJvdmVz",
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797797174000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QW50aHJvcGljIHRvIGJs",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797795058000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-MyBiaWcgdGhpbmdzIHdl",
-      "title": "3 big things we&apos;re watching in the holiday-shortened trading week ahead",
-      "summary": "",
-      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797790715000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-JmFwb3M7RHVuZXNkYXkm",
       "title": "&apos;Dunesday&apos; shattered domestic box office records but didn&apos;t live up to analysts&apos; lofty expectations",
       "summary": "",
@@ -357,145 +438,6 @@
       ],
       "symbols": [],
       "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SSByZXRpcmVkIGF0IDQw",
-      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-      "summary": "",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797784202000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-RGVjLiAzMSBpcyB0aGUg",
-      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797777001000,
-      "lang": "zh-CN",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [
-        "FED"
-      ],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-TmVhcmx5IGhhbGYgb2Yg",
-      "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
-      "summary": "",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797775201000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QWlybGluZXMgYmV0IG9u",
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797772118000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SSZhcG9zO20gYSBwc3lj",
-      "title": "I&apos;m a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "summary": "",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797771842000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-UnVubmluZyBzaG9lcyBh",
-      "title": "Running shoes are booming. Wall Street isn&apos;t sold",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797771601000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-QmV3YXJlIEFJIHRveXMg",
-      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-      "summary": "",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797771601000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-RGl2aWRlbmQgaW52ZXN0",
-      "title": "Dividend investing trounced the S&P 500 this year. Here&apos;s your income shopping list for 2027",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797770745000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [
-        "SPX"
-      ],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-TmV3IEJlcmtzaGlyZSBi",
-      "title": "New Berkshire buys push its Delta stake above 10%",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797769821000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     }
   ]
