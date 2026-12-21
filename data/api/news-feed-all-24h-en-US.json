@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1797804810866,
-  "crawlUpdatedAt": 1797804810866,
-  "crawlCount": 25,
+  "updatedAt": 1797816625634,
+  "crawlUpdatedAt": 1797816625634,
+  "crawlCount": 27,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -13,12 +13,27 @@
   ],
   "items": [
     {
-      "id": "Investing.com News-U3BhY2VYIHBvc3Rwb25l",
-      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "id": "Investing.com News-RG9sbGFyIG9mZiBoaWdo",
+      "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+      "url": "https://www.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-5097373",
       "source": "Investing.com News",
-      "publishedAt": 1797802939000,
+      "publishedAt": 1797816257000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U3BhY2VYIGRlbGF5cyBT",
+      "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
+      "source": "Investing.com News",
+      "publishedAt": 1797816179000,
       "lang": "en-US",
       "topics": [
         "macro"
@@ -28,72 +43,164 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-U3BhY2VYIGFib3J0cyB0",
-      "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+      "id": "CNBC Markets-T3BlbkFJIHNodXRzIGRv",
+      "title": "OpenAI shuts down experimental model after it creates an AI &apos;daughter,&apos; organizes a wedding",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797816040000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Q2hpbmEga2VlcHMgbG9h",
+      "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+      "summary": "",
+      "url": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+      "source": "Investing.com News",
+      "publishedAt": 1797816021000,
+      "lang": "en-US",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Q2hpbmEgaG9sZHMgbGVu",
+      "title": "China holds lending benchmarks in December for 19th successive month",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+      "source": "Investing.com News",
+      "publishedAt": 1797815924000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Rmx1ZW50IG9mZmljZXIg",
+      "title": "Fluent officer Matthew Conlin buys $10,485 in company stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/fluent-officer-matthew-conlin-buys-10485-in-company-stock-93CH-5097389",
+      "source": "Investing.com News",
+      "publishedAt": 1797815761000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-T3J0aG9QZWRpYXRyaWNz",
+      "title": "OrthoPediatrics officer sells $163,900 in common stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/orthopediatrics-officer-sells-163900-in-common-stock-93CH-5097388",
+      "source": "Investing.com News",
+      "publishedAt": 1797815754000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-T2R5c3NleSBNYXJpbmUg",
+      "title": "Odyssey Marine CEO Mark Justh buys $124,773 in stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-buys-124773-in-stock-93CH-5097380",
+      "source": "Investing.com News",
+      "publishedAt": 1797814853000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-R29sZCBlZGdlcyBoaWdo",
+      "title": "Gold edges higher as traders await U.S. inflation data, assess dollar strength",
+      "summary": "",
+      "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
+      "source": "Investing.com News",
+      "publishedAt": 1797814706000,
+      "lang": "en-US",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [
+        "XAU"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U2hhcmVzIHJpc2UgaW4g",
+      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+      "source": "Investing.com News",
+      "publishedAt": 1797814503000,
+      "lang": "en-US",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VVMgU2VuYXRlIHBhc3Nl",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "source": "Investing.com News",
+      "publishedAt": 1797814466000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-SWdub3JlIGRlYXRoIGNy",
+      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+      "summary": "",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1797810353000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-U3BhY2VYIGFib3J0cyBT",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "source": "CNBC Markets",
-      "publishedAt": 1797802201000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-UnVzc2lhIHN0b2NrcyBs",
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
-      "source": "Investing.com News",
-      "publishedAt": 1797801603000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-R3JhY2UgTWVuZyByZXBv",
-      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097250",
-      "source": "Investing.com News",
-      "publishedAt": 1797800508000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VS5TLiByZXRpcmVtZW50",
-      "title": "U.S. retirement savings has a diversification problem: Apollo’s Slok",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/us-retirement-savings-has-a-diversification-problem-apollos-slok-5097244",
-      "source": "Investing.com News",
-      "publishedAt": 1797799695000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-MjAyNyBpbnRlcm5ldCBv",
-      "title": "2027 internet outlook: Key themes and stocks to watch",
-      "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/2027-internet-outlook-key-themes-and-stocks-to-watch-5097236",
-      "source": "Investing.com News",
-      "publishedAt": 1797797981000,
+      "publishedAt": 1797806370000,
       "lang": "en-US",
       "topics": [
         "macro"
@@ -118,87 +225,12 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-VVMgU2VuYXRlIHBhc3Nl",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "source": "Investing.com News",
-      "publishedAt": 1797796826000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-UmVwdWJsaWMgQmFuY29y",
-      "title": "Republic Bancorp CEO acquires $46.3 million in class A shares",
-      "summary": "",
-      "url": "https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
-      "source": "Investing.com News",
-      "publishedAt": 1797795954000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-QW50aHJvcGljIHRvIGJs",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "summary": "",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "CNBC Markets",
       "publishedAt": 1797795058000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-QWxwaGFiZXQgcGF5cyAk",
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
-      "source": "Investing.com News",
-      "publishedAt": 1797793580000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-R3JhY2UgTWVuZyByZXBv",
-      "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5097217",
-      "source": "Investing.com News",
-      "publishedAt": 1797793561000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VXNjYiBGaW5hbmNpYWwg",
-      "title": "Uscb Financial director Howard Feinglass buys $8,540 in stock",
-      "summary": "",
-      "url": "https://www.investing.com/news/insider-trading-news/uscb-financial-director-howard-feinglass-buys-8540-in-stock-93CH-5097207",
-      "source": "Investing.com News",
-      "publishedAt": 1797792361000,
       "lang": "en-US",
       "topics": [
         "macro"
