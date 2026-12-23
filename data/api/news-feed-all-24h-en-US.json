@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1798040435135,
-  "crawlUpdatedAt": 1798040435135,
-  "crawlCount": 38,
+  "updatedAt": 1798060341821,
+  "crawlUpdatedAt": 1798060341821,
+  "crawlCount": 37,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -13,121 +13,233 @@
   ],
   "items": [
     {
-      "id": "CNBC Markets-VGhpcyBjb25zdW1lciBz",
-      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "id": "CNBC Markets-MTAteWVhciBUcmVhc3Vy",
+      "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
       "summary": "",
-      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
       "source": "CNBC Markets",
-      "publishedAt": 1798039757000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-UGF5Y2hleCBzdG9jayBw",
-      "title": "Paychex stock price target held at $130 by RBC on PEO strength, AI ramp",
-      "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/paychex-stock-price-target-held-at-130-by-rbc-on-peo-strength-ai-ramp-93CH-5102571",
-      "source": "Investing.com News",
-      "publishedAt": 1798039491000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VWlwYXRoIHN0b2NrIGhp",
-      "title": "Uipath stock hits 52-week low at $8.84",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/uipath-stock-hits-52week-low-at-884-93CH-5102566",
-      "source": "Investing.com News",
-      "publishedAt": 1798039204000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-UGlwZXIgU2FuZGxlciBy",
-      "title": "Piper Sandler reiterates SharkNinja stock rating amid FDA review",
-      "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-reiterates-sharkninja-stock-rating-amid-fda-review-93CH-5102562",
-      "source": "Investing.com News",
-      "publishedAt": 1798039143000,
-      "lang": "en-US",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-S0IgSG9tZSBzdG9jayBw",
-      "title": "KB Home stock price target cut to $44 by RBC Capital on weak results",
-      "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-44-by-rbc-capital-on-weak-results-93CH-5102561",
-      "source": "Investing.com News",
-      "publishedAt": 1798039133000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-RG9sbGFyIGdhaW5zIGFz",
-      "title": "Dollar gains as inflation, growth data back Fed hike bets",
-      "summary": "",
-      "url": "https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801",
-      "source": "Investing.com News",
-      "publishedAt": 1798039101000,
+      "publishedAt": 1798060257000,
       "lang": "en-US",
       "topics": [
         "rates"
       ],
       "symbols": [
-        "FED"
+        "UST10Y"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-SmFkZSBCaW9zY2llbmNl",
+      "title": "Jade Biosciences doses first patients in JADE301 Phase 1 trial",
+      "summary": "",
+      "url": "https://www.investing.com/news/company-news/jade-biosciences-doses-first-patients-in-jade301-phase-1-trial-93CH-5102866",
+      "source": "Investing.com News",
+      "publishedAt": 1798059867000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-Qml0Y29pbiZhcG9zO3Mg",
+      "title": "Bitcoin&apos;s four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798059722000,
+      "lang": "en-US",
+      "topics": [
+        "rates",
+        "crypto"
+      ],
+      "symbols": [
+        "BTC"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VVMgZHJpdmVycyBmYWNl",
+      "title": "US drivers face highest pre-Christmas fuel prices since Y2K, data shows",
+      "summary": "",
+      "url": "https://www.investing.com/news/commodities-news/us-drivers-face-highest-prechristmas-fuel-prices-since-y2k-data-shows-5102859",
+      "source": "Investing.com News",
+      "publishedAt": 1798059627000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-WmNhc2ggY28tZm91bmRl",
+      "title": "Zcash co-founder says Bitcoin must adapt to quantum threat or risk going obsolete",
+      "summary": "",
+      "url": "https://www.investing.com/news/cryptocurrency-news/zcash-cofounder-says-bitcoin-must-adapt-to-quantum-threat-or-risk-going-obsolete-5102854",
+      "source": "Investing.com News",
+      "publishedAt": 1798059381000,
+      "lang": "en-US",
+      "topics": [
+        "crypto"
+      ],
+      "symbols": [
+        "BTC"
+      ],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-V2VzQmFuY28gSW5jIEFE",
+      "title": "WesBanco Inc ADR stock hits 52-week low at 23.21 USD",
+      "summary": "",
+      "url": "https://www.investing.com/news/company-news/wesbanco-inc-adr-stock-hits-52week-low-at-2321-usd-93CH-5102850",
+      "source": "Investing.com News",
+      "publishedAt": 1798059122000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VU4gYXBwb2ludHMgc2Vu",
+      "title": "UN appoints senior insider as caretaker chief after deadlock",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
+      "source": "Investing.com News",
+      "publishedAt": 1798058899000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Q29uc3VtZXJzIEJhbmNv",
+      "title": "Consumers Bancorp CEO Ralph J. Lober II buys $15,830 in stock",
+      "summary": "",
+      "url": "https://www.investing.com/news/insider-trading-news/consumers-bancorp-ceo-ralph-j-lober-ii-buys-15830-in-stock-93CH-5102848",
+      "source": "Investing.com News",
+      "publishedAt": 1798058751000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RmlyZWZseSBBZXJvc3Bh",
+      "title": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/firefly-aerospace-vs-rocket-lab-valuation-gap-and-relativevalue-case-93CH-5102844",
+      "source": "Investing.com News",
+      "publishedAt": 1798058528000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RU5QSCB2cyBTRURHIHBh",
+      "title": "ENPH vs SEDG pairs trade: fundamentals and spread analysis",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/enph-vs-sedg-pairs-trade-fundamentals-and-spread-analysis-93CH-5102843",
+      "source": "Investing.com News",
+      "publishedAt": 1798058525000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-QmluYW5jZS5VUyBSZWFj",
+      "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
+      "summary": "",
+      "url": "https://www.investing.com/news/cryptocurrency-news/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5102841",
+      "source": "Investing.com News",
+      "publishedAt": 1798058475000,
+      "lang": "en-US",
+      "topics": [
+        "crypto"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-RXhjbHVzaXZlLVNwb3J0",
+      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
+      "source": "Investing.com News",
+      "publishedAt": 1798058193000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-U3Rha2UgaW4gR29sZGVu",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798058189000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [
+        "XAU"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-R29sZG1hbiBTYWNocyZh",
+      "title": "Goldman Sachs&apos; once-hot stock has cooled off. What could drive a rebound in 2027",
+      "summary": "",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798057436000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [
+        "XAU"
       ],
       "sentimentHint": "positive",
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-Q29yZSBpbmZsYXRpb24g",
-      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "id": "CNBC Markets-U3BhY2VYIHNheXMgaXQg",
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
       "summary": "",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
       "source": "CNBC Markets",
-      "publishedAt": 1798038966000,
-      "lang": "en-US",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [
-        "FED"
-      ],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-RU9HIFJlc291cmNlcyBD",
-      "title": "EOG Resources COO sells $340,619 in company stock",
-      "summary": "",
-      "url": "https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
-      "source": "Investing.com News",
-      "publishedAt": 1798038958000,
+      "publishedAt": 1798057365000,
       "lang": "en-US",
       "topics": [
         "macro"
@@ -137,46 +249,72 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-Qml0Y29pbiAyMDI3IG91",
-      "title": "Bitcoin 2027 outlook: 5 forces that could shape the year",
+      "id": "CNBC Markets-QWx0aW1ldGVy4oCZcyBH",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
       "summary": "",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
-      "source": "Investing.com News",
-      "publishedAt": 1798038834000,
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798051801000,
       "lang": "en-US",
       "topics": [
-        "crypto"
+        "macro"
       ],
-      "symbols": [
-        "BTC"
-      ],
+      "symbols": [],
       "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-Qml0Y29pbiBleHRlbmRz",
-      "title": "Bitcoin extends gains to $46.6k as Anthropic research lifts crypto sentiment",
+      "id": "CNBC Markets-VHJ1bXAgc2V0IHRvIHNp",
+      "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
       "summary": "",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
-      "source": "Investing.com News",
-      "publishedAt": 1798038766000,
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798048477000,
       "lang": "en-US",
       "topics": [
-        "crypto"
+        "macro"
       ],
-      "symbols": [
-        "BTC"
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-QVNNTCBwbGFucyBsb2Ji",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798045838000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
       ],
+      "symbols": [],
       "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-V2FsbCBTdHJlZXQsIGRv",
-      "title": "Wall Street, dollar higher after US inflation report as AI doubts linger",
+      "id": "CNBC Markets-VUFFIOKAmFNweSBTaGVp",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
       "summary": "",
-      "url": "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
-      "source": "Investing.com News",
-      "publishedAt": 1798038740000,
+      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798044033000,
+      "lang": "en-US",
+      "topics": [
+        "crypto"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-TG9va2luZyB0byAmYXBv",
+      "title": "Looking to &apos;cash-maxx&apos; in the new year? Here&apos;s when financial planners say a higher rate is worth switching banks",
+      "summary": "",
+      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798043404000,
       "lang": "en-US",
       "topics": [
         "rates"
@@ -186,12 +324,27 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-U3RldmVuIE1hZGRlbiBz",
-      "title": "Steven Madden stock hits 52-week low at $29.95",
+      "id": "CNBC Markets-VGhpcyBjb25zdW1lciBz",
+      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
       "summary": "",
-      "url": "https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
-      "source": "Investing.com News",
-      "publishedAt": 1798038664000,
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798042953000,
+      "lang": "en-US",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "CNBC Markets-VHJ1bXAgbGVhdmVzIG9w",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "summary": "",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798041856000,
       "lang": "en-US",
       "topics": [
         "macro"
@@ -216,21 +369,6 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-VUFFIOKAmFNweSBTaGVp",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798037612000,
-      "lang": "en-US",
-      "topics": [
-        "crypto"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-T3BlbkFJ4oCZcyBwb2V0",
       "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
       "summary": "",
@@ -243,38 +381,6 @@
       ],
       "symbols": [],
       "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-MTAteWVhciBUcmVhc3Vy",
-      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798035824000,
-      "lang": "en-US",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [
-        "UST10Y"
-      ],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-T3VyIHRvcCAxMCB0aGlu",
-      "title": "Our top 10 things to watch in the stock market Wednesday",
-      "summary": "",
-      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798034759000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
@@ -338,23 +444,6 @@
       "quality": "fresh"
     },
     {
-      "id": "CNBC Markets-VGhlIFMmUCA1MDAmYXBv",
-      "title": "The S&P 500&apos;s biggest winner this year isn&apos;t an AI name. How to trade it from here",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798026056000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [
-        "SPX"
-      ],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-VWtyYWluaWFuIGRlYnQg",
       "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
       "summary": "",
@@ -397,21 +486,6 @@
       ],
       "symbols": [],
       "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SmFwYW7igJlzIG1lZ2Fi",
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798002459000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
@@ -504,98 +578,6 @@
       ],
       "symbols": [],
       "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VHJ1bXAgbGVhdmVzIG9w",
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797979083000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SXTigJlzIGEgYnV5ZXLi",
-      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-      "summary": "",
-      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797969342000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-U2VuYXRlIERlbW9jcmF0",
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797965090000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SVJTLCBUcmVhc3VyeSBs",
-      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797963528000,
-      "lang": "en-US",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [
-        "UST10Y"
-      ],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-S2V2aW4gRHVyYW50IGxh",
-      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797959010000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VHJ1bXAgdG91dHMgU3Bh",
-      "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1797958010000,
-      "lang": "en-US",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     }
   ]
