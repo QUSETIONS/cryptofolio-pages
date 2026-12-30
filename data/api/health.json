@@ -1,11 +1,11 @@
 {
   "ok": true,
   "version": "2026-02-09-public-stability-v1",
-  "timestamp": 1798594211364,
+  "timestamp": 1798619668141,
   "services": {
     "coingecko": {
-      "ok": false,
-      "status": 0
+      "ok": true,
+      "status": 200
     },
     "yahoo": {
       "ok": true,
