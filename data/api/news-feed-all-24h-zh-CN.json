@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1798796194855,
-  "crawlUpdatedAt": 1798796194855,
-  "crawlCount": 26,
+  "updatedAt": 1798826628353,
+  "crawlUpdatedAt": 1798826628353,
+  "crawlCount": 19,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -13,12 +13,12 @@
   ],
   "items": [
     {
-      "id": "Investing.com News-VG90YWxFbmVyZ2llcyB0",
-      "title": "TotalEnergies to invest $166 mln more in Adani Green JV",
+      "id": "Investing.com News-Q2lzY28gYmVzdCBwZXJm",
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
       "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+      "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
       "source": "Investing.com News",
-      "publishedAt": 1798794233000,
+      "publishedAt": 1798826050000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -28,36 +28,155 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-Qml0Y29pbiBwaW5uZWQg",
-      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "id": "CNBC Markets-T3BlbkFJLCBBbnRocm9w",
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York&apos;s RAISE Act, which goes into effect Jan. 1",
       "summary": "",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "source": "Investing.com News",
-      "publishedAt": 1798793546000,
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798824130000,
       "lang": "zh-CN",
       "topics": [
-        "rates",
-        "crypto"
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-QllEIGVuZHMgMjAyNiBh",
+      "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+      "source": "Investing.com News",
+      "publishedAt": 1798821739000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-TW9kZXJuYSBlYXNpbHkg",
+      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+      "source": "Investing.com News",
+      "publishedAt": 1798821374000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
       ],
       "symbols": [
-        "BTC"
+        "SPX"
       ],
       "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-Q2hpbmEgdm93cyBjb3Vu",
-      "title": "China vows countermeasures over U.S. car ban",
+      "id": "Investing.com News-SXNyYWVsIHN0b2NrcyBs",
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
       "summary": "",
-      "url": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
+      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
       "source": "Investing.com News",
-      "publishedAt": 1798791522000,
+      "publishedAt": 1798818902000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-TnZpZGlhIHNhbGUgYnkg",
+      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
+      "summary": "",
+      "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+      "source": "Investing.com News",
+      "publishedAt": 1798816054000,
       "lang": "zh-CN",
       "topics": [
         "macro"
       ],
       "symbols": [],
       "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VVMgY2hpcCBjdXJicyBv",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "summary": "",
+      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "source": "Investing.com News",
+      "publishedAt": 1798814191000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-QW50aHJvcGljIHRvIGF1",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+      "source": "Investing.com News",
+      "publishedAt": 1798812741000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VGh1cnNkYXkgaW5zaWRl",
+      "title": "Thursday insider buys and sells: Energy, biotech, and more",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+      "source": "Investing.com News",
+      "publishedAt": 1798812086000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-U3RpZmVsIHJlaXRlcmF0",
+      "title": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel",
+      "summary": "",
+      "url": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+      "source": "Investing.com News",
+      "publishedAt": 1798810863000,
+      "lang": "zh-CN",
+      "topics": [
+        "rates"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VHJhdmFsYSBMYXVuY2hl",
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "summary": "",
+      "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+      "source": "Investing.com News",
+      "publishedAt": 1798805605000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
       "quality": "fresh"
     },
     {
@@ -67,36 +186,6 @@
       "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
       "source": "CNBC Markets",
       "publishedAt": 1798790730000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-U29tZSBsb3lhbCBHdWNj",
-      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-      "source": "Investing.com News",
-      "publishedAt": 1798790428000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-Q2hpbmEgdm93cyBjb3Vu",
-      "title": "China vows countermeasures over US law banning Chinese cars",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
-      "source": "Investing.com News",
-      "publishedAt": 1798780339000,
       "lang": "zh-CN",
       "topics": [
         "macro"
@@ -118,81 +207,6 @@
       ],
       "symbols": [],
       "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-TklPIHNheXMgRGVjIEVW",
-      "title": "NIO says Dec EV deliveries fall 26%",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
-      "source": "Investing.com News",
-      "publishedAt": 1798778767000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "negative",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-TGkgQXV0byBEZWNlbWJl",
-      "title": "Li Auto December deliveries fall 6%",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
-      "source": "Investing.com News",
-      "publishedAt": 1798778742000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "negative",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-WFBFTkcgc2F5cyBEZWMg",
-      "title": "XPENG says Dec deliveries jump 61%",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635",
-      "source": "Investing.com News",
-      "publishedAt": 1798778739000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-QW50aHJvcGljIHNheXMg",
-      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
-      "source": "Investing.com News",
-      "publishedAt": 1798776694000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-QW50aHJvcGljIHRvIGF1",
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "source": "Investing.com News",
-      "publishedAt": 1798773499000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     },
     {
@@ -283,126 +297,6 @@
       ],
       "symbols": [],
       "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SG91dGhpcyBkZXBsb3kg",
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798739133000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-SGFzc2V0dCBzYXlzIGN5",
-      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798738664000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Q2hpbmEgcmVoZWFyc2Vk",
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798736601000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-RW5lcmd5IGludmVzdGlu",
-      "title": "Energy investing outlook for 2027: Four themes to watch",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798736525000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-TmV3IE1lZGljYWlkIHdv",
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798734058000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-WW91ciBib3NzIGNhbiBw",
-      "title": "Your boss can put $5,400 toward your student loans in 2027. Here&apos;s what to know",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798730637000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-TmlrZTogSnVzdCBidXkg",
-      "title": "Nike: Just buy it — for less, says Mike Khouw",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798723685000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Qm9tYnNoZWxsIGNvdXJ0",
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798720044000,
-      "lang": "zh-CN",
-      "topics": [
-        "crypto"
-      ],
-      "symbols": [],
-      "sentimentHint": "negative",
       "quality": "fresh"
     }
   ]
