@@ -8,10 +8,6 @@
       "source": "Yahoo Finance",
       "points": [
         {
-          "ts": 1790812800000,
-          "value": 84853.1015625
-        },
-        {
           "ts": 1790899200000,
           "value": 84497.2109375
         },
@@ -377,7 +373,11 @@
         },
         {
           "ts": 1798761600000,
-          "value": 49133.890625
+          "value": 0
+        },
+        {
+          "ts": 1798848000000,
+          "value": 47262.390625
         }
       ]
     },
@@ -1495,12 +1495,12 @@
     }
   ],
   "factors": {
-    "totalMarketCapUsd": 1822058443454.04,
-    "totalVolumeUsd": 40519983852.627174,
-    "marketCapChange24h": -2.169907907203044,
-    "btcDominance": 54.12983040705425
+    "totalMarketCapUsd": 1772333293206.704,
+    "totalVolumeUsd": 43814595821.40414,
+    "marketCapChange24h": -5.702956861269762,
+    "btcDominance": 53.76468523867592
   },
-  "updatedAt": 1798826627345,
+  "updatedAt": 1798848022385,
   "quality": "fresh",
   "sources": [
     "Yahoo Finance",

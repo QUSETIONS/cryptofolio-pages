@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1798826628353,
-  "crawlUpdatedAt": 1798826628353,
-  "crawlCount": 19,
+  "updatedAt": 1798848023257,
+  "crawlUpdatedAt": 1798848023257,
+  "crawlCount": 13,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -12,6 +12,119 @@
     "CrawlerRSS"
   ],
   "items": [
+    {
+      "id": "CNBC Markets-VHJ1bXAgc2F5cyB0aGUg",
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "summary": "",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC Markets",
+      "publishedAt": 1798847854000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Qml0Y29pbiBraWNrcyBv",
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "summary": "",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "source": "Investing.com News",
+      "publishedAt": 1798843636000,
+      "lang": "zh-CN",
+      "topics": [
+        "rates",
+        "crypto"
+      ],
+      "symbols": [
+        "BTC"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VVMgY2hpcCBjdXJicyBv",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "summary": "",
+      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "source": "Investing.com News",
+      "publishedAt": 1798842979000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "negative",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Q2l0aeKAmXMgdG9wIFUu",
+      "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+      "summary": "",
+      "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+      "source": "Investing.com News",
+      "publishedAt": 1798840467000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-R29sZG1hbiBTYWNocyBu",
+      "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+      "summary": "",
+      "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+      "source": "Investing.com News",
+      "publishedAt": 1798830704000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [
+        "XAU"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-TWFudWZhY3R1cmluZyBQ",
+      "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+      "source": "Investing.com News",
+      "publishedAt": 1798830049000,
+      "lang": "zh-CN",
+      "topics": [
+        "rates",
+        "macro"
+      ],
+      "symbols": [
+        "FED"
+      ],
+      "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-VGVjaENyZWF0ZSBHcm91",
+      "title": "TechCreate Group names Susan Lim as financial controller",
+      "summary": "",
+      "url": "https://www.investing.com/news/company-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5109710",
+      "source": "Investing.com News",
+      "publishedAt": 1798826672000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
     {
       "id": "Investing.com News-Q2lzY28gYmVzdCBwZXJm",
       "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
@@ -90,111 +203,6 @@
       "quality": "fresh"
     },
     {
-      "id": "Investing.com News-TnZpZGlhIHNhbGUgYnkg",
-      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
-      "summary": "",
-      "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
-      "source": "Investing.com News",
-      "publishedAt": 1798816054000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VVMgY2hpcCBjdXJicyBv",
-      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "summary": "",
-      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-      "source": "Investing.com News",
-      "publishedAt": 1798814191000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "negative",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-QW50aHJvcGljIHRvIGF1",
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "source": "Investing.com News",
-      "publishedAt": 1798812741000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VGh1cnNkYXkgaW5zaWRl",
-      "title": "Thursday insider buys and sells: Energy, biotech, and more",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
-      "source": "Investing.com News",
-      "publishedAt": 1798812086000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-U3RpZmVsIHJlaXRlcmF0",
-      "title": "Stifel reiterates Buy on Glaukos stock after Epioxa physician panel",
-      "summary": "",
-      "url": "https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
-      "source": "Investing.com News",
-      "publishedAt": 1798810863000,
-      "lang": "zh-CN",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-VHJhdmFsYSBMYXVuY2hl",
-      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
-      "summary": "",
-      "url": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
-      "source": "Investing.com News",
-      "publishedAt": 1798805605000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-V2lsbCB0aGUgSXJhbiB3",
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "summary": "",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798790730000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
       "id": "CNBC Markets-VGhlIHN0cm9uZ2VzdCBF",
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
       "summary": "",
@@ -207,96 +215,6 @@
       ],
       "symbols": [],
       "sentimentHint": "positive",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VHJ1bXAgaGlrZXMgQ2Fu",
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798759328000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-RkFBIHN0cmlrZXMgZGVh",
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798751893000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-T2lsIHByaWNlcyBwb3N0",
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798747676000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-T3VyIHRvcCBhbmQgYm90",
-      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-      "summary": "",
-      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798745347000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-Q29wcGVyIHByaWNlcyBq",
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798744891000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-MjAyNyBob3VzaW5nIG1h",
-      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "summary": "",
-      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798740395000,
-      "lang": "zh-CN",
-      "topics": [
-        "rates"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
       "quality": "fresh"
     }
   ]
