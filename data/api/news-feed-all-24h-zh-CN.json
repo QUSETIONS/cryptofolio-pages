@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": 1798848023257,
-  "crawlUpdatedAt": 1798848023257,
-  "crawlCount": 13,
+  "updatedAt": 1798869301285,
+  "crawlUpdatedAt": 1798869301285,
+  "crawlCount": 12,
   "lastErrorCode": "",
   "quality": "fresh",
   "topic": "all",
@@ -13,18 +13,63 @@
   ],
   "items": [
     {
+      "id": "Investing.com News-SmV0Qmx1ZSBmbGlnaHQg",
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "summary": "",
+      "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "source": "Investing.com News",
+      "publishedAt": 1798867457000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-UmVuZXdlZCBhdHRhY2tz",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "summary": "",
+      "url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+      "source": "Investing.com News",
+      "publishedAt": 1798864937000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
+      "quality": "fresh"
+    },
+    {
       "id": "CNBC Markets-VHJ1bXAgc2F5cyB0aGUg",
       "title": "Trump says the U.S. has launched airstrikes against Iran",
       "summary": "",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "source": "CNBC Markets",
-      "publishedAt": 1798847854000,
+      "publishedAt": 1798854464000,
       "lang": "zh-CN",
       "topics": [
         "macro"
       ],
       "symbols": [],
       "sentimentHint": "neutral",
+      "quality": "fresh"
+    },
+    {
+      "id": "Investing.com News-Tm9ydGggS29yZWFuIGVj",
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+      "summary": "",
+      "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+      "source": "Investing.com News",
+      "publishedAt": 1798852722000,
+      "lang": "zh-CN",
+      "topics": [
+        "macro"
+      ],
+      "symbols": [],
+      "sentimentHint": "positive",
       "quality": "fresh"
     },
     {
@@ -153,68 +198,6 @@
       ],
       "symbols": [],
       "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-QllEIGVuZHMgMjAyNiBh",
-      "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
-      "source": "Investing.com News",
-      "publishedAt": 1798821739000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-TW9kZXJuYSBlYXNpbHkg",
-      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
-      "source": "Investing.com News",
-      "publishedAt": 1798821374000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [
-        "SPX"
-      ],
-      "sentimentHint": "neutral",
-      "quality": "fresh"
-    },
-    {
-      "id": "Investing.com News-SXNyYWVsIHN0b2NrcyBs",
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
-      "summary": "",
-      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
-      "source": "Investing.com News",
-      "publishedAt": 1798818902000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "negative",
-      "quality": "fresh"
-    },
-    {
-      "id": "CNBC Markets-VGhlIHN0cm9uZ2VzdCBF",
-      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-      "summary": "",
-      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-      "source": "CNBC Markets",
-      "publishedAt": 1798779661000,
-      "lang": "zh-CN",
-      "topics": [
-        "macro"
-      ],
-      "symbols": [],
-      "sentimentHint": "positive",
       "quality": "fresh"
     }
   ]
